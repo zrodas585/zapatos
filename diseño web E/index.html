@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo Dinámico — 6°2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <div>
+      <span class="etiqueta">6°2 · Desarrollo de Aplicaciones Web Dinámicas</span>
+      <h1>Catálogo Dinámico</h1>
+      <p>Carrusel de productos, cambio de tema y carrito con JavaScript</p>
+    </div>
+
+    <nav class="barra-acciones" aria-label="Acciones principales">
+      <button type="button" id="boton-tema" onclick="cambiarTema()">🌙 Noche</button>
+      <a href="index.html" class="enlace-nav">Inicio</a>
+      <a href="#seccion-carrusel" class="enlace-nav">Carrusel</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section id="seccion-carrusel" class="tarjeta-carrusel" aria-label="Producto actual">
+      <div class="zona-imagen">
+        <img id="foto-producto" src="" alt="Imagen del producto" />
+        <span id="indicador-slide" class="indicador">1 / 6</span>
+      </div>
+
+      <article class="detalle-producto">
+        <h2 id="titulo-producto"></h2>
+        <p id="texto-producto"></p>
+        <p id="valor-producto" class="precio"></p>
+
+        <div class="botones-accion">
+          <button type="button" id="boton-carrito" class="btn-principal" onclick="agregarAlCarrito()">
+            🛒 Agregar al carrito
+          </button>
+        </div>
+
+        <div class="botones-navegacion">
+          <button type="button" id="boton-anterior" class="btn-secundario" onclick="anterior()">
+            ← Anterior
+          </button>
+          <button type="button" id="boton-siguiente" class="btn-secundario" onclick="siguiente()">
+            Siguiente →
+          </button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Hecho para Desarrollo de Aplicaciones Web Dinámicas · 6°2</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
